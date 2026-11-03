@@ -1,0 +1,3228 @@
+{
+ "columns": [
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "anamneses",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "anamneses",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "anamneses",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "jsonb",
+   "type": "jsonb",
+   "table": "anamneses",
+   "column": "data",
+   "default": "'{}'::jsonb",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "anamneses",
+   "column": "created_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "anamneses",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointment_requests",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointment_requests",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointment_requests",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointment_requests",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "appointment_requests",
+   "column": "preferred_date",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointment_requests",
+   "column": "period",
+   "default": "'qualquer'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointment_requests",
+   "column": "reason",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointment_requests",
+   "column": "status",
+   "default": "'pendente'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointment_requests",
+   "column": "response",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "appointment_requests",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointment_requests",
+   "column": "modality",
+   "default": "'presencial'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointments",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointments",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointments",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "appointments",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "title",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "appointments",
+   "column": "starts_at",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "appointments",
+   "column": "ends_at",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "status",
+   "default": "'agendado'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "kind",
+   "default": "'consulta'::text",
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "appointments",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "modality",
+   "default": "'presencial'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "meeting_url",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "appointments",
+   "column": "tele_consent_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "appointments",
+   "column": "booked_by_patient",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "reason",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "approval",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "appointments",
+   "column": "google_event_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "availability",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "availability",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "availability",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "availability",
+   "column": "weekday",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "time",
+   "type": "time without time zone",
+   "table": "availability",
+   "column": "start_time",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "time",
+   "type": "time without time zone",
+   "table": "availability",
+   "column": "end_time",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "availability",
+   "column": "modality",
+   "default": "'ambos'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "availability",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "campaigns",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "campaigns",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "campaigns",
+   "column": "title",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "campaigns",
+   "column": "audience",
+   "default": "'todos'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "campaigns",
+   "column": "message",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "campaigns",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_integrations",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_integrations",
+   "column": "gas_url",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_integrations",
+   "column": "gas_secret",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_integrations",
+   "column": "notify_email",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "clinic_integrations",
+   "column": "calendar_sync",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_integrations",
+   "column": "last_sync_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_integrations",
+   "column": "last_error",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_integrations",
+   "column": "updated_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_integrations",
+   "column": "last_seen_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_integrations",
+   "column": "account_email",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_invites",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_invites",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_invites",
+   "column": "code",
+   "default": "upper(substr(replace((gen_random_uuid())::text, '-'::text, ''::text), 1, 8))",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_invites",
+   "column": "role",
+   "default": "'dentista'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_invites",
+   "column": "profession",
+   "default": "'odontologia'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_invites",
+   "column": "label",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_invites",
+   "column": "created_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_invites",
+   "column": "used_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_invites",
+   "column": "used_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_invites",
+   "column": "expires_at",
+   "default": "(now() + '14 days'::interval)",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_invites",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_members",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinic_members",
+   "column": "user_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "role",
+   "default": "'owner'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "full_name",
+   "default": "''::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "council",
+   "default": "'CRO'::text",
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "council_number",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "council_uf",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "specialty",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "cpf",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "color",
+   "default": "'#0f766e'::text",
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinic_members",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "profession",
+   "default": "'odontologia'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "meet_url",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinic_members",
+   "column": "bio",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "clinic_members",
+   "column": "accepts_online",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "clinic_members",
+   "column": "accepts_presencial",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "clinic_members",
+   "column": "slot_min",
+   "default": "30",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "clinic_members",
+   "column": "online_price",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "clinics",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "cnpj",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "phone",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "email",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "address",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "city",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "state",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "rx_header",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "rx_footer",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "clinics",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "slug",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "clinics",
+   "column": "public_booking",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "booking_note",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "clinics",
+   "column": "min_lead_hours",
+   "default": "2",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "logo_url",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "clinics",
+   "column": "booking_requires_approval",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "theme_primary",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "clinics",
+   "column": "theme_accent",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "crm_leads",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "crm_leads",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "phone",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "email",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "source",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "stage",
+   "default": "'novo'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "interest",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "crm_leads",
+   "column": "value",
+   "default": "0",
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "crm_leads",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "crm_leads",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "crm_leads",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "document_templates",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "document_templates",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "document_templates",
+   "column": "doc_type",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "document_templates",
+   "column": "title",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "document_templates",
+   "column": "content",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "document_templates",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "documents",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "documents",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "documents",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "documents",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "professional_name",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "doc_type",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "rx_type",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "content",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "documents",
+   "column": "no_date",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "sent_to",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "documents",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "verify_code",
+   "default": "upper(substr(replace((gen_random_uuid())::text, '-'::text, ''::text), 1, 10))",
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "content_hash",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "signed_file_path",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "documents",
+   "column": "signed_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "documents",
+   "column": "signed_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "documents",
+   "column": "share_token",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "documents",
+   "column": "share_expires_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "dose_logs",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "dose_logs",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "dose_logs",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "dose_logs",
+   "column": "data_aplicacao",
+   "default": "CURRENT_DATE",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "dose_logs",
+   "column": "dose",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "dose_logs",
+   "column": "local_aplicacao",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "dose_logs",
+   "column": "observacao",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "dose_logs",
+   "column": "aplicado_por",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "dose_logs",
+   "column": "source",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "dose_logs",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "evolutions",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "evolutions",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "evolutions",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "evolutions",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "evolutions",
+   "column": "professional_name",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "evolutions",
+   "column": "chief_complaint",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "evolutions",
+   "column": "content",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "evolutions",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "evolutions",
+   "column": "cid",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "finance_entries",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "finance_entries",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "finance_entries",
+   "column": "kind",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "finance_entries",
+   "column": "description",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "finance_entries",
+   "column": "category",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "finance_entries",
+   "column": "amount",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "finance_entries",
+   "column": "due_date",
+   "default": "CURRENT_DATE",
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "finance_entries",
+   "column": "paid_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "finance_entries",
+   "column": "method",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "finance_entries",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "finance_entries",
+   "column": "plan_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "finance_entries",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "google_jobs",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "google_jobs",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "google_jobs",
+   "column": "kind",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "jsonb",
+   "type": "jsonb",
+   "table": "google_jobs",
+   "column": "payload",
+   "default": "'{}'::jsonb",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "google_jobs",
+   "column": "ref_table",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "google_jobs",
+   "column": "ref_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "google_jobs",
+   "column": "status",
+   "default": "'pendente'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "google_jobs",
+   "column": "attempts",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "jsonb",
+   "type": "jsonb",
+   "table": "google_jobs",
+   "column": "result",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "google_jobs",
+   "column": "error",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "google_jobs",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "google_jobs",
+   "column": "sent_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "google_jobs",
+   "column": "done_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "ideas",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "ideas",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "ideas",
+   "column": "author_name",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "ideas",
+   "column": "text",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "ideas",
+   "column": "votes",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "ideas",
+   "column": "status",
+   "default": "'nova'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "ideas",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "import_keys",
+   "column": "key_hash",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "import_keys",
+   "column": "purpose",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "import_keys",
+   "column": "expires_at",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "import_keys",
+   "column": "used_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "import_staging",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "import_staging",
+   "column": "source",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "jsonb",
+   "type": "jsonb",
+   "table": "import_staging",
+   "column": "payload",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "import_staging",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "insurances",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "insurances",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "insurances",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "insurances",
+   "column": "ans_code",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "insurances",
+   "column": "phone",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "insurances",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "insurances",
+   "column": "discount_pct",
+   "default": "0",
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "insurances",
+   "column": "active",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "insurances",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "odontogram",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "odontogram",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "odontogram",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "odontogram",
+   "column": "tooth",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "_text",
+   "type": "ARRAY",
+   "table": "odontogram",
+   "column": "faces",
+   "default": "'{}'::text[]",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "odontogram",
+   "column": "condition",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "odontogram",
+   "column": "status",
+   "default": "'existente'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "odontogram",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "odontogram",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "patients",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "patients",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "patients",
+   "column": "record_number",
+   "default": "nextval('patients_record_number_seq'::regclass)",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "cpf",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "rg",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "patients",
+   "column": "birth_date",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "sex",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "phone",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "email",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "zip",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "address",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "city",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "state",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "patients",
+   "column": "insurance_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "insurance_card",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "guardian_name",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "occupation",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "origin",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "_text",
+   "type": "ARRAY",
+   "table": "patients",
+   "column": "tags",
+   "default": "'{}'::text[]",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "alerts",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "patients",
+   "column": "active",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "patients",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "patients",
+   "column": "user_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "patients",
+   "column": "portal_code",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "procedures",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "procedures",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "procedures",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "procedures",
+   "column": "category",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "procedures",
+   "column": "code",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "procedures",
+   "column": "duration_min",
+   "default": "30",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "procedures",
+   "column": "material_cost",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "procedures",
+   "column": "hour_cost",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "procedures",
+   "column": "tax_pct",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "procedures",
+   "column": "margin_pct",
+   "default": "30",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "procedures",
+   "column": "price",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "procedures",
+   "column": "active",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "procedures",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "return_alerts",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "return_alerts",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "return_alerts",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "return_alerts",
+   "column": "due_date",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "return_alerts",
+   "column": "reason",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "return_alerts",
+   "column": "done",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "return_alerts",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_items",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_items",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_items",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_items",
+   "column": "category",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_items",
+   "column": "unit",
+   "default": "'un'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "stock_items",
+   "column": "quantity",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "stock_items",
+   "column": "min_quantity",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "stock_items",
+   "column": "unit_cost",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_items",
+   "column": "supplier",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "stock_items",
+   "column": "expires_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "stock_items",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_movements",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_movements",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_movements",
+   "column": "item_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_movements",
+   "column": "kind",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "stock_movements",
+   "column": "quantity",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "stock_movements",
+   "column": "note",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "stock_movements",
+   "column": "created_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "stock_movements",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_items",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_items",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_items",
+   "column": "plan_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_items",
+   "column": "procedure_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "treatment_items",
+   "column": "description",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "treatment_items",
+   "column": "tooth",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "_text",
+   "type": "ARRAY",
+   "table": "treatment_items",
+   "column": "faces",
+   "default": "'{}'::text[]",
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "treatment_items",
+   "column": "price",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "treatment_items",
+   "column": "status",
+   "default": "'pendente'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "treatment_items",
+   "column": "done_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "treatment_items",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_plans",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_plans",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "treatment_plans",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "treatment_plans",
+   "column": "title",
+   "default": "'Plano de tratamento'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "treatment_plans",
+   "column": "status",
+   "default": "'orcamento'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "treatment_plans",
+   "column": "discount",
+   "default": "0",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "treatment_plans",
+   "column": "payment_terms",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "treatment_plans",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "vitals",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "vitals",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "vitals",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "vitals",
+   "column": "measured_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "pa_sis",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "pa_dia",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "fc",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "fr",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "vitals",
+   "column": "temp",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "spo2",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "vitals",
+   "column": "peso",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "vitals",
+   "column": "altura",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "vitals",
+   "column": "glicemia",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "vitals",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "vitals",
+   "column": "created_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "vitals",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_checkins",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_checkins",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_checkins",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_checkins",
+   "column": "data",
+   "default": "CURRENT_DATE",
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_checkins",
+   "column": "semana",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "dose",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_checkins",
+   "column": "peso",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "queixas",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "_text",
+   "type": "ARRAY",
+   "table": "weight_checkins",
+   "column": "sintomas",
+   "default": "'{}'::text[]",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "photo_path",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "drive_url",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "weight_checkins",
+   "column": "notified_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "notify_error",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "weight_checkins",
+   "column": "reviewed_at",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_checkins",
+   "column": "reviewed_by",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_checkins",
+   "column": "resposta",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "weight_checkins",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_logs",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_logs",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_logs",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_logs",
+   "column": "data",
+   "default": "CURRENT_DATE",
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_logs",
+   "column": "peso",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_logs",
+   "column": "cintura_cm",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_logs",
+   "column": "quadril_cm",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_logs",
+   "column": "gordura_pct",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_logs",
+   "column": "observacao",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "weight_logs",
+   "column": "registrado_pelo_paciente",
+   "default": "false",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_logs",
+   "column": "source",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "weight_logs",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_treatments",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_treatments",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "weight_treatments",
+   "column": "patient_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "medication",
+   "default": "'Tirzepatida'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "dose_inicial",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "dose_atual",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "weight_treatments",
+   "column": "frequencia_dias",
+   "default": "7",
+   "nullable": "NO"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_treatments",
+   "column": "data_inicio",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_treatments",
+   "column": "proxima_aplicacao",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_treatments",
+   "column": "peso_inicial",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_treatments",
+   "column": "peso_meta",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_treatments",
+   "column": "altura",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "numeric",
+   "type": "numeric",
+   "table": "weight_treatments",
+   "column": "valor_mensalidade",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "date",
+   "type": "date",
+   "table": "weight_treatments",
+   "column": "data_vencimento",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "status_pagamento",
+   "default": "'pendente'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "weight_treatments",
+   "column": "ativo",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "weight_treatments",
+   "column": "lembrete_ativo",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "observacoes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "source",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "weight_treatments",
+   "column": "source_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "weight_treatments",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_events",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_events",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_events",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_events",
+   "column": "place_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "title",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "kind",
+   "default": "'atendimento'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "work_events",
+   "column": "starts_at",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "work_events",
+   "column": "ends_at",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "location",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "source",
+   "default": "'mhpep'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_events",
+   "column": "google_event_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_events",
+   "column": "series_id",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "work_events",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_places",
+   "column": "id",
+   "default": "gen_random_uuid()",
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_places",
+   "column": "clinic_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "uuid",
+   "type": "uuid",
+   "table": "work_places",
+   "column": "professional_id",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "name",
+   "default": null,
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "kind",
+   "default": "'hospital'::text",
+   "nullable": "NO"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "address",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "city",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "phone",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "color",
+   "default": "'#7c3aed'::text",
+   "nullable": "YES"
+  },
+  {
+   "udt": "text",
+   "type": "text",
+   "table": "work_places",
+   "column": "notes",
+   "default": null,
+   "nullable": "YES"
+  },
+  {
+   "udt": "int4",
+   "type": "integer",
+   "table": "work_places",
+   "column": "travel_min",
+   "default": "30",
+   "nullable": "NO"
+  },
+  {
+   "udt": "bool",
+   "type": "boolean",
+   "table": "work_places",
+   "column": "active",
+   "default": "true",
+   "nullable": "NO"
+  },
+  {
+   "udt": "timestamptz",
+   "type": "timestamp with time zone",
+   "table": "work_places",
+   "column": "created_at",
+   "default": "now()",
+   "nullable": "NO"
+  }
+ ],
+ "buckets": [
+  {
+   "id": "signed-docs",
+   "name": "signed-docs",
+   "type": "STANDARD",
+   "owner": null,
+   "public": false,
+   "owner_id": null,
+   "created_at": "2026-11-03T05:48:17.46855+00:00",
+   "updated_at": "2026-11-03T05:48:17.46855+00:00",
+   "file_size_limit": 10485760,
+   "versioning_status": "DISABLED",
+   "allowed_mime_types": [
+    "application/pdf"
+   ],
+   "avif_autodetection": false,
+   "lifecycle_configuration": null,
+   "lifecycle_configuration_generation": null
+  },
+  {
+   "id": "progress-photos",
+   "name": "progress-photos",
+   "type": "STANDARD",
+   "owner": null,
+   "public": false,
+   "owner_id": null,
+   "created_at": "2026-11-03T07:16:49.34342+00:00",
+   "updated_at": "2026-11-03T07:16:49.34342+00:00",
+   "file_size_limit": 5242880,
+   "versioning_status": "DISABLED",
+   "allowed_mime_types": [
+    "image/jpeg",
+    "image/png",
+    "image/webp"
+   ],
+   "avif_autodetection": false,
+   "lifecycle_configuration": null,
+   "lifecycle_configuration_generation": null
+  }
+ ],
+ "extensions": [
+  "plpgsql",
+  "pg_stat_statements",
+  "uuid-ossp",
+  "pgcrypto",
+  "supabase_vault",
+  "pg_net"
+ ]
+}
